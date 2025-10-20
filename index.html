@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PCOS To Wellness - Edukasi</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="disclaimer-popup" class="popup">
+        <div class="popup-content">
+            <h2>Disclaimer</h2>
+            <p>Aplikasi ini untuk edukasi saja. Konsultasikan dengan dokter atau ahli gizi untuk saran medis pribadi. Dirancang oleh Mahasiswa Gizi, Fakultas Kesehatan Masyarakat, Universitas Tadulako.</p>
+            <button onclick="closeDisclaimer()">Saya Mengerti</button>
+        </div>
+    </div>
+
+    <header>
+        <nav>
+            <div class="logo">PCOS To Wellness 🌿</div>
+            <button id="theme-toggle" onclick="toggleTheme()">🌙 Tema Gelap</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Aplikasi Edukatif Interaktif PCOS 💚</h1>
+            <p>Pelajari PCOS melalui quiz 10 soal, video motivasi, dan tips sehat! Klik tombol untuk mulai.</p>
+        </section>
+
+        <section class="quiz-section">
+            <h2>Quiz PCOS: Test Pengetahuan Anda! 🧠 (10 Soal)</h2>
+            <div id="progress-bar" style="width: 100%; background: #ddd; height: 20px; border-radius: 10px; margin: 1rem 0;">
+                <div id="progress-fill" style="width: 0%; background: #4CAF50; height: 100%; border-radius: 10px; transition: width 0.3s;"></div>
+            </div>
+            <div id="question-container" class="quiz-card"></div>
+            <button id="next-btn" onclick="nextQuestion()" disabled>Next</button>
+            <button id="submit-btn" onclick="submitQuiz()" style="display:none;">Submit Quiz</button>
+            <button onclick="startQuiz()">Reset Quiz</button>
+        </section>
+
+        <section id="result-section" style="display:none;" class="result-card">
+            <h2 id="result-title">Hasil Quiz Anda</h2>
+            <p id="result-score"></p>
+            <div id="result-feedback"></div>
+            <button onclick="shareResult()">Share Hasil ke WhatsApp</button>
+        </section>
+
+        <section class="video-section">
+            <h2>Video Edukatif PCOS 🎥</h2>
+            <div class="video-tabs">
+                <button onclick="loadVideos('Motivasi')">Motivasi</button>
+                <button onclick="loadVideos('Olahraga')">Olahraga</button>
+                <button onclick="loadVideos('Gizi')">Gizi</button>
+                <button onclick="loadVideos('EdukasiPCOS')">Edukasi PCOS</button>
+            </div>
+            <div id="video-container" class="video-card">
+                <iframe width="100%" height="315" src="https://www.youtube.com/embed/eHJ2hR9t5NA" frameborder="0" allowfullscreen></iframe>
+                <p>Video motivasi: Inspirasi untuk wanita kuat menghadapi tantangan kesehatan. 🌟</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025, Program Studi Gizi. Semua hak dilindungi. | <button onclick="clearAllData()">Clear Data Lokal</button></p>
+        <p>Disclaimer: Edukasi saja, bukan pengganti medis.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
